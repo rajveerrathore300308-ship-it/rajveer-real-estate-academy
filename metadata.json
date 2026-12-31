@@ -1,0 +1,6 @@
+{
+  "name": "Rajveer Rathore Real Estate Academy",
+  "description": "Study real estate fundamentals, property dealing, risk management, and portfolio diversification with interactive quizzes, deal analyzers, and step-by-step guides created by Rajveer Rathore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
